@@ -10,3 +10,8 @@ node_modules/
 .coverage
 .coverage.*
 *.egg-info/
+
+# environment files
+.env
+.env.*
+!.env.example
